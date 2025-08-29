@@ -1,0 +1,53 @@
+.productos{
+    margin-top: 30px;
+
+}
+.productos h3{
+    margin-top: 15px;
+}
+
+.productos h2{
+    font-family: Arial, sans-serif;
+}
+
+.producto{
+    justify-content: center;
+    max-width: 600px;
+    margin: auto;
+    display: inline-block;
+    margin-top: 10px;
+}
+.producto img{
+    width: 170px;
+    height: auto;
+    display: inline;
+    display: inline-block;
+    border: 1px solid rgb(194, 194, 194);
+    border-radius: 3px;
+    padding: 40px 20px;
+    margin-top: 10px;
+}
+
+.pantalones{
+    background-color: #A2D2FF;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+}
+
+.sueteres{
+    background-color: #FFC300;
+    color: rgb(255, 254, 254);
+    font-weight: 600;
+}
+
+.playeras{
+    background-color: #A2D2FF;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+}
+
+.chaquetas{
+    background-color: #FFC300;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+}
